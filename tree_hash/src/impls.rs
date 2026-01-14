@@ -1,7 +1,7 @@
 use super::*;
+use alloc::sync::Arc;
 use alloy_primitives::{Address, FixedBytes, U128, U256};
 use ssz::{Bitfield, Fixed, Variable};
-use std::sync::Arc;
 use typenum::Unsigned;
 
 fn int_to_hash256(int: u64) -> Hash256 {

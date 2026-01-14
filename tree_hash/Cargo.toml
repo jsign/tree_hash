@@ -23,4 +23,6 @@ tree_hash_derive = { path = "../tree_hash_derive", version = "0.10.0" }
 ethereum_ssz_derive = "0.9.0"
 
 [features]
+default = ["std"]
+std = ["alloy-primitives/std", "ethereum_hashing/std"]
 arbitrary = ["alloy-primitives/arbitrary"]
